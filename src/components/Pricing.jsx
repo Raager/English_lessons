@@ -30,7 +30,7 @@ const PlanCard = memo(({ plan, i }) => {
   const { icon: Icon, name, price, priceUSD, period, desc, features, cta, featured, badge, accentColor, accentBg, accentBdr } = plan
   return (
     <motion.div
-      className={`relative rounded-3xl overflow-hidden ${featured ? 'md:-mt-4 md:mb-4' : ''}`}
+      className={`relative rounded-3xl ${featured ? 'md:-mt-4 md:mb-4' : ''}`}
       initial={{ opacity: 0, y: 42 }} whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }} transition={{ delay: i * .11, duration: .5 }}
       whileHover={{ y: -7 }}
