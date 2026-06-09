@@ -54,8 +54,7 @@ const PlanCard = memo(({ plan, i }) => {
         {badge && (
           <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20">
             <span className="px-4 py-1.5 rounded-full text-xs font-bold text-white"
-              style={{ background: 'linear-gradient(135deg,var(--violet,#7C5CFF),#5B3FE0)' }}>
-              ⭐ {badge}
+              style={{ background: 'linear-gradient(135deg,var(--violet,#7C5CFF),#5B3FE0)' }}>{badge}
             </span>
           </div>
         )}
